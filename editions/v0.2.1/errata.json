@@ -1,0 +1,100 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24444315",
+  "base_archive_sha256": "48940ebca428d4f907f0ac9072fab905e52eb04c470c0ea89a369d1c48dafb6b",
+  "concept_doi": "10.5281/zenodo.24444269",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI inspection of the listed image regions with prior proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in the full JSON text string, end excluded. JSON arrays are zero-based. Unprefixed and result_ fields give previous and current positions respectively. Each bbox is an approximate column region [left,top,right,bottom] in pixels from the top left at image_size. image_sha256 refers to the inspected page raster. base_image_sha256 identifies the corresponding scan in the previous edition. Renditions of the same page can have different hashes.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "f023-C-08",
+      "json_path": "pages[22].surfaces[0].units[19].text",
+      "start": 0,
+      "end": 1,
+      "before": "雲",
+      "after": "云",
+      "result_unit": "f023-C-08",
+      "result_json_path": "pages[22].surfaces[0].units[19].text",
+      "result_start": 0,
+      "result_end": 1,
+      "candidate": "云",
+      "decision": "採改",
+      "reason": "首字僅見短橫、長橫與下部折筆，不見雨頭，依手寫形錄「云」。",
+      "source_image": "https://content.staatsbibliothek-berlin.de/dc/1858908833-0023/full/full/0/default.jpg",
+      "image_sha256": "52ba1204809febbad5f0b8bb712c303c4fcc06f434617d6a977b29ff39a5655b",
+      "base_image_sha256": "52ba1204809febbad5f0b8bb712c303c4fcc06f434617d6a977b29ff39a5655b",
+      "image_size": [
+        4479,
+        3022
+      ],
+      "bbox": [
+        635,
+        976,
+        834,
+        2891
+      ]
+    },
+    {
+      "id": "E02",
+      "unit": "f023-D-02",
+      "json_path": "pages[22].surfaces[0].units[21].text",
+      "start": 1,
+      "end": 2,
+      "before": "草",
+      "after": "軍",
+      "result_unit": "f023-D-02",
+      "result_json_path": "pages[22].surfaces[0].units[21].text",
+      "result_start": 1,
+      "result_end": 2,
+      "candidate": "軍",
+      "decision": "採改",
+      "reason": "第二字上方覆筆成冖，下方車形中豎穿過多橫，暫錄「軍」。",
+      "source_image": "https://content.staatsbibliothek-berlin.de/dc/1858908833-0023/full/full/0/default.jpg",
+      "image_sha256": "52ba1204809febbad5f0b8bb712c303c4fcc06f434617d6a977b29ff39a5655b",
+      "base_image_sha256": "52ba1204809febbad5f0b8bb712c303c4fcc06f434617d6a977b29ff39a5655b",
+      "image_size": [
+        4479,
+        3022
+      ],
+      "bbox": [
+        435,
+        976,
+        635,
+        2891
+      ]
+    },
+    {
+      "id": "E03",
+      "unit": "f070-E-06",
+      "json_path": "pages[69].surfaces[0].units[20].text",
+      "start": 5,
+      "end": 6,
+      "before": "山",
+      "after": "",
+      "result_unit": "f070-E-06",
+      "result_json_path": "pages[69].surfaces[0].units[20].text",
+      "result_start": 5,
+      "result_end": 5,
+      "candidate": "",
+      "decision": "刪衍",
+      "reason": "「白」下緊接「菊」的艸頭與下部，兩字之間沒有獨立字或增補記號，刪去衍錄的「山」。",
+      "source_image": "https://content.staatsbibliothek-berlin.de/dc/1858908833-0070/full/full/0/default.jpg",
+      "image_sha256": "f2983053c319ff774d46d9cef7f8cbec9433e73a49d2d60889a0cb10be386f7b",
+      "base_image_sha256": "f2983053c319ff774d46d9cef7f8cbec9433e73a49d2d60889a0cb10be386f7b",
+      "image_size": [
+        4472,
+        3022
+      ],
+      "bbox": [
+        1006,
+        968,
+        1205,
+        2885
+      ]
+    }
+  ],
+  "retained": []
+}
